@@ -1,6 +1,6 @@
 #ros topic
-imu_topic: "/imu_filter/data" #/imu_filter/data /mavros/imu/data_raw
-odom_topic: "/vins_fusion/odometry"
+imu_topic: "/iris_0/mavros/imu/data_raw"
+odom_topic: "/aft_mapped_to_init"
 motion_capture_topic: "/motion_capture/motion_capture_odom"
 tof_topic: "/mavros/px4flow/raw/optical_flow_rad"
 vins_valid_topic: "/vins_fusion/vins_fail"
@@ -15,7 +15,7 @@ gyro_walk_std: 1e-4
 use_motion_capture: false
 
 # tof
-use_tof: true
+use_tof: false
 tof_deriv_thresh: 5.0
 tof_merge_freq: 5.0
 tof_ground_bias: 0.06
