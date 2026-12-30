@@ -1,0 +1,5 @@
+FOXGLOVE HTTP 101, advertised /rtmdet_tiny/annotated/compressed
+RAW (640, 480, 'rgb8', 'camera_color_optical_frame')
+JPEG ((480, 640, 3), 30726, 'camera_color_optical_frame')
+LIVE_COUNTS {"seconds": 8.008, "preview": 240, "raw": 240, "stats": 1}
+DETECTION_STATS {"engine": "/root/data/rtmdet-orin02/model/rtmdet_tiny_640_fp16.engine", "confidence": 0.41358643770217896, "window_s": 5.021767332999843, "source_stamp_ns": 1796973300576475859, "received": 300, "processed": 299, "detection_overwritten": 0, "annotated_published": 298, "preview_overwritten": 0, "detection_fps": 29.86996211757879, "annotated_fps": 29.86996211757879, "p95_ms": {"preprocess": 6.5, "inference": 24.12, "postprocess": 8.99, "detect": 40.14, "preview_work": 3.62, "preview": 43.82}}

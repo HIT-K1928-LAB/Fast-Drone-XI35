@@ -1,0 +1,306 @@
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Using CATKIN_DEVEL_PREFIX: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel
+-- Using CMAKE_PREFIX_PATH: /root/Fast-Drone-XI35/devel;/opt/ros/noetic
+-- This workspace overlays: /root/Fast-Drone-XI35/devel;/opt/ros/noetic
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using Debian Python package layout
+-- Found PY_em: /usr/lib/python3/dist-packages/em.py  
+-- Using empy: /usr/lib/python3/dist-packages/em.py
+-- Using CATKIN_ENABLE_TESTING: OFF
+-- catkin 0.8.12
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 1 packages in topological order:
+-- ~~  - rtmdet_lidar_perception
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'rtmdet_lidar_perception'
+-- ==> add_subdirectory(rtmdet_lidar_perception)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- external path for tensorrt not found
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE  
+-- Found CUDA: /usr/local/cuda (found suitable exact version "11.4") 
+-- Found OpenCV: /usr/local/opencv-4.5.4 (found version "4.5.4") 
+-- Found CUDA: /usr/local/cuda (found version "11.4") 
+-- rtmdet_lidar_perception: 2 messages, 0 services
+-- Installing devel-space wrapper /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/scripts/rtmdet_detection_frontend.py to /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/rtmdet_lidar_perception
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/build
+Scanning dependencies of target nav_msgs_generate_messages_eus
+Scanning dependencies of target nav_msgs_generate_messages_lisp
+[  0%] Built target nav_msgs_generate_messages_lisp
+[  0%] Built target nav_msgs_generate_messages_eus
+Scanning dependencies of target std_msgs_generate_messages_nodejs
+Scanning dependencies of target geometry_msgs_generate_messages_eus
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_nodejs
+Scanning dependencies of target std_msgs_generate_messages_py
+Scanning dependencies of target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_py
+Scanning dependencies of target actionlib_msgs_generate_messages_eus
+Scanning dependencies of target rosgraph_msgs_generate_messages_eus
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target actionlib_msgs_generate_messages_eus
+Scanning dependencies of target nav_msgs_generate_messages_py
+Scanning dependencies of target geometry_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target nav_msgs_generate_messages_py
+Scanning dependencies of target roscpp_generate_messages_cpp
+Scanning dependencies of target roscpp_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_eus
+Scanning dependencies of target tf2_msgs_generate_messages_eus
+Scanning dependencies of target sensor_msgs_generate_messages_py
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_py
+Scanning dependencies of target actionlib_msgs_generate_messages_py
+Scanning dependencies of target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_msgs_generate_messages_py
+Scanning dependencies of target actionlib_msgs_generate_messages_cpp
+Scanning dependencies of target _rtmdet_lidar_perception_generate_messages_check_deps_Detection2DArray
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+Scanning dependencies of target std_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target _rtmdet_lidar_perception_generate_messages_check_deps_Detection2DArray
+Scanning dependencies of target _rtmdet_lidar_perception_generate_messages_check_deps_Detection2D
+Scanning dependencies of target std_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_lisp
+Scanning dependencies of target std_msgs_generate_messages_eus
+[  0%] Built target _rtmdet_lidar_perception_generate_messages_check_deps_Detection2D
+[  0%] Built target std_msgs_generate_messages_eus
+Scanning dependencies of target geometry_msgs_generate_messages_lisp
+Scanning dependencies of target roscpp_generate_messages_py
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_lisp
+Scanning dependencies of target tf2_msgs_generate_messages_cpp
+Scanning dependencies of target roscpp_generate_messages_nodejs
+[  0%] Built target tf2_msgs_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_nodejs
+Scanning dependencies of target actionlib_msgs_generate_messages_lisp
+Scanning dependencies of target actionlib_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_msgs_generate_messages_lisp
+Scanning dependencies of target geometry_msgs_generate_messages_nodejs
+Scanning dependencies of target visualization_msgs_generate_messages_lisp
+[  0%] Built target visualization_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+Scanning dependencies of target geometry_msgs_generate_messages_cpp
+Scanning dependencies of target tf2_msgs_generate_messages_py
+[  0%] Built target tf2_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_cpp
+Scanning dependencies of target nav_msgs_generate_messages_cpp
+Scanning dependencies of target visualization_msgs_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_cpp
+[  0%] Built target visualization_msgs_generate_messages_eus
+Scanning dependencies of target roscpp_generate_messages_lisp
+Scanning dependencies of target rtmdet_lidar_perception_generate_messages_nodejs
+[  6%] Built target roscpp_generate_messages_lisp
+[  6%] Generating Javascript code from rtmdet_lidar_perception/Detection2D.msg
+[ 12%] Generating Javascript code from rtmdet_lidar_perception/Detection2DArray.msg
+Scanning dependencies of target rosgraph_msgs_generate_messages_py
+[ 12%] Built target rtmdet_lidar_perception_generate_messages_nodejs
+[ 12%] Built target rosgraph_msgs_generate_messages_py
+Scanning dependencies of target nav_msgs_generate_messages_nodejs
+Scanning dependencies of target sensor_msgs_generate_messages_cpp
+[ 12%] Built target nav_msgs_generate_messages_nodejs
+[ 12%] Built target sensor_msgs_generate_messages_cpp
+Scanning dependencies of target visualization_msgs_generate_messages_cpp
+Scanning dependencies of target sensor_msgs_generate_messages_eus
+[ 12%] Built target visualization_msgs_generate_messages_cpp
+[ 12%] Built target sensor_msgs_generate_messages_eus
+Scanning dependencies of target sensor_msgs_generate_messages_lisp
+Scanning dependencies of target sensor_msgs_generate_messages_nodejs
+[ 12%] Built target sensor_msgs_generate_messages_lisp
+[ 12%] Built target sensor_msgs_generate_messages_nodejs
+Scanning dependencies of target tf2_msgs_generate_messages_nodejs
+[ 12%] Built target tf2_msgs_generate_messages_nodejs
+Scanning dependencies of target rtmdet_lidar_target_tracker
+Scanning dependencies of target visualization_msgs_generate_messages_nodejs
+[ 18%] Building CXX object rtmdet_lidar_perception/CMakeFiles/rtmdet_lidar_target_tracker.dir/src/lidar_target_tracker.cpp.o
+[ 18%] Built target visualization_msgs_generate_messages_nodejs
+Scanning dependencies of target visualization_msgs_generate_messages_py
+[ 18%] Built target visualization_msgs_generate_messages_py
+Scanning dependencies of target rosgraph_msgs_generate_messages_cpp
+[ 18%] Built target rosgraph_msgs_generate_messages_cpp
+Scanning dependencies of target rtmdet_lidar_perception_generate_messages_lisp
+[ 25%] Generating Lisp code from rtmdet_lidar_perception/Detection2D.msg
+[ 31%] Generating Lisp code from rtmdet_lidar_perception/Detection2DArray.msg
+[ 31%] Built target rtmdet_lidar_perception_generate_messages_lisp
+Scanning dependencies of target tf2_msgs_generate_messages_lisp
+[ 31%] Built target tf2_msgs_generate_messages_lisp
+Scanning dependencies of target rtmdet_lidar_perception_generate_messages_py
+[ 37%] Generating Python from MSG rtmdet_lidar_perception/Detection2D
+[ 43%] Generating Python from MSG rtmdet_lidar_perception/Detection2DArray
+[ 50%] Generating Python msg __init__.py for rtmdet_lidar_perception
+[ 50%] Built target rtmdet_lidar_perception_generate_messages_py
+Scanning dependencies of target rtmdet_lidar_perception_generate_messages_cpp
+[ 56%] Generating C++ code from rtmdet_lidar_perception/Detection2D.msg
+[ 62%] Generating C++ code from rtmdet_lidar_perception/Detection2DArray.msg
+[ 62%] Built target rtmdet_lidar_perception_generate_messages_cpp
+Scanning dependencies of target rtmdet_lidar_perception_generate_messages_eus
+[ 68%] Generating EusLisp code from rtmdet_lidar_perception/Detection2D.msg
+[ 75%] Generating EusLisp code from rtmdet_lidar_perception/Detection2DArray.msg
+[ 81%] Generating EusLisp manifest code for rtmdet_lidar_perception
+[ 81%] Built target rtmdet_lidar_perception_generate_messages_eus
+Scanning dependencies of target rtmdet_lidar_perception_generate_messages
+[ 81%] Built target rtmdet_lidar_perception_generate_messages
+[ 87%] Linking CXX shared library /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/librtmdet_lidar_target_tracker.so
+[ 87%] Built target rtmdet_lidar_target_tracker
+Scanning dependencies of target rtmdet_lidar_fusion
+[ 93%] Building CXX object rtmdet_lidar_perception/CMakeFiles/rtmdet_lidar_fusion.dir/src/rtmdet_lidar_fusion.cpp.o
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp: In member function ‘void YoloTrtNode::loadEngine()’:
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:579:58: warning: ‘int32_t nvinfer1::ICudaEngine::getBindingIndex(const char*) const’ is deprecated [-Wdeprecated-declarations]
+  579 |         input_index_  = engine_->getBindingIndex("images");
+      |                                                          ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1427:28: note: declared here
+ 1427 |     TRT_DEPRECATED int32_t getBindingIndex(char const* name) const noexcept
+      |                            ^~~~~~~~~~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:580:59: warning: ‘int32_t nvinfer1::ICudaEngine::getBindingIndex(const char*) const’ is deprecated [-Wdeprecated-declarations]
+  580 |         output_index_ = engine_->getBindingIndex("output0");
+      |                                                           ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1427:28: note: declared here
+ 1427 |     TRT_DEPRECATED int32_t getBindingIndex(char const* name) const noexcept
+      |                            ^~~~~~~~~~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:581:36: warning: ‘int32_t nvinfer1::ICudaEngine::getNbBindings() const’ is deprecated [-Wdeprecated-declarations]
+  581 |         if (engine_->getNbBindings() != 2 || input_index_ < 0 || output_index_ < 0 ||
+      |                                    ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1399:28: note: declared here
+ 1399 |     TRT_DEPRECATED int32_t getNbBindings() const noexcept
+      |                            ^~~~~~~~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:582:53: warning: ‘nvinfer1::DataType nvinfer1::ICudaEngine::getBindingDataType(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+  582 |             engine_->getBindingDataType(input_index_) != nvinfer1::DataType::kFLOAT ||
+      |                                                     ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1522:29: note: declared here
+ 1522 |     TRT_DEPRECATED DataType getBindingDataType(int32_t bindingIndex) const noexcept
+      |                             ^~~~~~~~~~~~~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:583:54: warning: ‘nvinfer1::DataType nvinfer1::ICudaEngine::getBindingDataType(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+  583 |             engine_->getBindingDataType(output_index_) != nvinfer1::DataType::kFLOAT ||
+      |                                                      ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1522:29: note: declared here
+ 1522 |     TRT_DEPRECATED DataType getBindingDataType(int32_t bindingIndex) const noexcept
+      |                             ^~~~~~~~~~~~~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:584:51: warning: ‘nvinfer1::TensorFormat nvinfer1::ICudaEngine::getBindingFormat(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+  584 |             engine_->getBindingFormat(input_index_) != nvinfer1::TensorFormat::kLINEAR ||
+      |                                                   ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1788:33: note: declared here
+ 1788 |     TRT_DEPRECATED TensorFormat getBindingFormat(int32_t bindingIndex) const noexcept
+      |                                 ^~~~~~~~~~~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:585:52: warning: ‘nvinfer1::TensorFormat nvinfer1::ICudaEngine::getBindingFormat(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+  585 |             engine_->getBindingFormat(output_index_) != nvinfer1::TensorFormat::kLINEAR) {
+      |                                                    ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1788:33: note: declared here
+ 1788 |     TRT_DEPRECATED TensorFormat getBindingFormat(int32_t bindingIndex) const noexcept
+      |                                 ^~~~~~~~~~~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:588:64: warning: ‘nvinfer1::Dims nvinfer1::ICudaEngine::getBindingDimensions(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+  588 |         input_dims = engine_->getBindingDimensions(input_index_);
+      |                                                                ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1492:25: note: declared here
+ 1492 |     TRT_DEPRECATED Dims getBindingDimensions(int32_t bindingIndex) const noexcept
+      |                         ^~~~~~~~~~~~~~~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:589:66: warning: ‘nvinfer1::Dims nvinfer1::ICudaEngine::getBindingDimensions(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+  589 |         output_dims = engine_->getBindingDimensions(output_index_);
+      |                                                                  ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1492:25: note: declared here
+ 1492 |     TRT_DEPRECATED Dims getBindingDimensions(int32_t bindingIndex) const noexcept
+      |                         ^~~~~~~~~~~~~~~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:617:55: warning: ‘int32_t nvinfer1::ICudaEngine::getNbBindings() const’ is deprecated [-Wdeprecated-declarations]
+  617 |         device_buffers_.resize(engine_->getNbBindings(), nullptr);
+      |                                                       ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1399:28: note: declared here
+ 1399 |     TRT_DEPRECATED int32_t getNbBindings() const noexcept
+      |                            ^~~~~~~~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp: In member function ‘bool YoloTrtNode::infer()’:
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1247:85: warning: ‘bool nvinfer1::IExecutionContext::enqueueV2(void* const*, cudaStream_t, CUevent_st**)’ is deprecated [-Wdeprecated-declarations]
+ 1247 |         const bool ok = context_->enqueueV2(device_buffers_.data(), stream_, nullptr);
+      |                                                                                     ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:2814:25: note: declared here
+ 2814 |     TRT_DEPRECATED bool enqueueV2(void* const* bindings, cudaStream_t stream, cudaEvent_t* inputConsumed) noexcept
+      |                         ^~~~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp: In member function ‘void YoloTrtNode::RuntimeDeleter::operator()(nvinfer1::IRuntime*) const’:
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:2207:30: warning: ‘void nvinfer1::IRuntime::destroy()’ is deprecated [-Wdeprecated-declarations]
+ 2207 |                 ptr->destroy();
+      |                              ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:682:25: note: declared here
+  682 |     TRT_DEPRECATED void destroy() noexcept
+      |                         ^~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp: In member function ‘void YoloTrtNode::EngineDeleter::operator()(nvinfer1::ICudaEngine*) const’:
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:2218:30: warning: ‘void nvinfer1::ICudaEngine::destroy()’ is deprecated [-Wdeprecated-declarations]
+ 2218 |                 ptr->destroy();
+      |                              ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1609:25: note: declared here
+ 1609 |     TRT_DEPRECATED void destroy() noexcept
+      |                         ^~~~~~~
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp: In member function ‘void YoloTrtNode::ContextDeleter::operator()(nvinfer1::IExecutionContext*) const’:
+/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:2229:30: warning: ‘void nvinfer1::IExecutionContext::destroy()’ is deprecated [-Wdeprecated-declarations]
+ 2229 |                 ptr->destroy();
+      |                              ^
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/src/rtmdet_lidar_fusion.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:2371:25: note: declared here
+ 2371 |     TRT_DEPRECATED void destroy() noexcept
+      |                         ^~~~~~~
+[100%] Linking CXX executable /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/rtmdet_lidar_perception/rtmdet_lidar_fusion
+[100%] Built target rtmdet_lidar_fusion
+Base path: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws
+Source space: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src
+Build space: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/build
+Devel space: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel
+Install space: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/install
+Creating symlink "/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/CMakeLists.txt" pointing to "/opt/ros/noetic/share/catkin/cmake/toplevel.cmake"
+####
+#### Running command: "cmake /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src -DCATKIN_ENABLE_TESTING=OFF -DCATKIN_DEVEL_PREFIX=/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel -DCMAKE_INSTALL_PREFIX=/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/install -G Unix Makefiles" in "/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/build"
+####
+####
+#### Running command: "make -j2" in "/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/build"
+####

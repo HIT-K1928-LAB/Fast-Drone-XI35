@@ -1,0 +1,26 @@
+<launch>
+    <!-- 加载相机参数（分辨率/曝光/帧率等） -->
+    <rosparam file="$(find hikrobot_camera)/config/camera-indoor.yaml" command="load"/>
+
+    <!--
+      相机驱动：发布 raw /hikrobot_camera/rgb
+      其按需生成的 /hikrobot_camera/rgb/compressed 作为高质量录制流
+    -->
+    <node pkg="hikrobot_camera" type="hikrobot_camera" name="hikrobot_camera"
+          respawn="true" output="screen">
+        <rosparam param="/hikrobot_camera/rgb/compressed/format">jpeg</rosparam>
+        <rosparam param="/hikrobot_camera/rgb/compressed/jpeg_quality">80</rosparam>
+    </node>
+
+    <!--
+      预览低质量流：republish 的 out:= 填【基础话题】，
+      compressed 插件会自动在后面补 /compressed，
+      最终发布话题为 /hikrobot_camera/rgb/preview/compressed
+    -->
+    <node name="republish_rgb_preview" pkg="image_transport" type="republish"
+          args="raw in:=/hikrobot_camera/rgb compressed out:=/hikrobot_camera/rgb/preview"
+          output="screen">
+        <rosparam param="/hikrobot_camera/rgb/preview/compressed/format">jpeg</rosparam>
+        <rosparam param="/hikrobot_camera/rgb/preview/compressed/jpeg_quality">10</rosparam>
+    </node>
+</launch>

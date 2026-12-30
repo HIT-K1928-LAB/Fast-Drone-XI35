@@ -1,0 +1,2 @@
+BAG /root/data/rtmdet_recordings/20261211_071507_iIidB3/rtmdet_rgb_annotated.bag
+REAL_D455_BAG {"seconds": 6.902, "counts": {"/camera/color/image_raw": 207, "/rtmdet_tiny/annotated/compressed": 204, "/rtmdet_tiny/stats": 2}, "cpu_ram_samples": 9}

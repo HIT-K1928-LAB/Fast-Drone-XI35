@@ -1,0 +1,313 @@
+-- Using CATKIN_DEVEL_PREFIX: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel
+-- Using CMAKE_PREFIX_PATH: /root/Fast-Drone-XI35/devel;/opt/ros/noetic
+-- This workspace overlays: /root/Fast-Drone-XI35/devel;/opt/ros/noetic
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using Debian Python package layout
+-- Using empy: /usr/lib/python3/dist-packages/em.py
+-- Using CATKIN_ENABLE_TESTING: OFF
+-- catkin 0.8.12
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 3 packages in topological order:
+-- ~~  - rtmdet_lidar_perception
+-- ~~  - vikit_ros
+-- ~~  - fast_livo
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'rtmdet_lidar_perception'
+-- ==> add_subdirectory(rtmdet_lidar_perception)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- external path for tensorrt not found
+-- Found CUDA: /usr/local/cuda (found version "11.4") 
+-- rtmdet_lidar_perception: 2 messages, 0 services
+-- Installing devel-space wrapper /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/scripts/rtmdet_detection_frontend.py to /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/rtmdet_lidar_perception
+-- +++ processing catkin package: 'vikit_ros'
+-- ==> add_subdirectory(vikit_ros)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Found CUDA: /usr/local/cuda (found suitable exact version "11.4") 
+-- +++ processing catkin package: 'fast_livo'
+-- ==> add_subdirectory(FAST-LIVO2)
+-- Build Type: Release
+-- Current CPU architecture: aarch64
+-- Using 64-bit ARM optimizations: -O3 -mcpu=native -mtune=native -ffast-math
+-- Processor count: 8
+-- Multithreading enabled. Cores: 4
+-- OpenMP found
+-- mimalloc not found, proceeding without it
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Checking for module 'eigen3'
+--   Found eigen3, version 3.3.7
+-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.3") 
+-- Eigen found (include: /usr/include/eigen3, version: 3.3.7)
+-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found suitable version "1.71.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+-- Checking for module 'flann'
+--   Found flann, version 1.9.1
+-- Found FLANN: /usr/lib/aarch64-linux-gnu/libflann_cpp.so  
+-- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)
+-- The imported target "vtkParseOGLExt" references the file
+   "/usr/bin/vtkParseOGLExt-7.1"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtkRenderingPythonTkWidgets" references the file
+   "/usr/lib/aarch64-linux-gnu/libvtkRenderingPythonTkWidgets.so"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtk" references the file
+   "/usr/bin/vtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "pvtk" references the file
+   "/usr/bin/pvtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- Checking for module 'libusb-1.0'
+--   Found libusb-1.0, version 1.0.23
+-- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so  
+-- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+-- Found OpenNI2: /usr/lib/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so;libusb::libusb)
+** WARNING ** io features related to pcap will be disabled
+** WARNING ** io features related to png will be disabled
+-- Eigen found (include: /usr/include/eigen3, version: 3.3.7)
+-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so;libusb::libusb)
+-- Found Qhull: /usr/lib/aarch64-linux-gnu/libqhull_r.so  
+-- QHULL found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libqhull_r.so)
+-- looking for PCL_COMMON
+-- Found PCL_COMMON: /usr/local/pcl1.13/lib/libpcl_common.so  
+-- looking for PCL_KDTREE
+-- Found PCL_KDTREE: /usr/local/pcl1.13/lib/libpcl_kdtree.so  
+-- looking for PCL_OCTREE
+-- Found PCL_OCTREE: /usr/local/pcl1.13/lib/libpcl_octree.so  
+-- looking for PCL_SEARCH
+-- Found PCL_SEARCH: /usr/local/pcl1.13/lib/libpcl_search.so  
+-- looking for PCL_SAMPLE_CONSENSUS
+-- Found PCL_SAMPLE_CONSENSUS: /usr/local/pcl1.13/lib/libpcl_sample_consensus.so  
+-- looking for PCL_FILTERS
+-- Found PCL_FILTERS: /usr/local/pcl1.13/lib/libpcl_filters.so  
+-- looking for PCL_2D
+-- Found PCL_2D: /usr/local/pcl1.13/include/pcl-1.13  
+-- looking for PCL_GEOMETRY
+-- Found PCL_GEOMETRY: /usr/local/pcl1.13/include/pcl-1.13  
+-- looking for PCL_IO
+-- Found PCL_IO: /usr/local/pcl1.13/lib/libpcl_io.so  
+-- looking for PCL_FEATURES
+-- Found PCL_FEATURES: /usr/local/pcl1.13/lib/libpcl_features.so  
+-- looking for PCL_ML
+-- Found PCL_ML: /usr/local/pcl1.13/lib/libpcl_ml.so  
+-- looking for PCL_SEGMENTATION
+-- Found PCL_SEGMENTATION: /usr/local/pcl1.13/lib/libpcl_segmentation.so  
+-- looking for PCL_VISUALIZATION
+-- Found PCL_VISUALIZATION: /usr/local/pcl1.13/lib/libpcl_visualization.so  
+-- looking for PCL_SURFACE
+-- Found PCL_SURFACE: /usr/local/pcl1.13/lib/libpcl_surface.so  
+-- looking for PCL_REGISTRATION
+-- Found PCL_REGISTRATION: /usr/local/pcl1.13/lib/libpcl_registration.so  
+-- looking for PCL_KEYPOINTS
+-- Found PCL_KEYPOINTS: /usr/local/pcl1.13/lib/libpcl_keypoints.so  
+-- looking for PCL_TRACKING
+-- Found PCL_TRACKING: /usr/local/pcl1.13/lib/libpcl_tracking.so  
+-- looking for PCL_RECOGNITION
+-- Found PCL_RECOGNITION: /usr/local/pcl1.13/lib/libpcl_recognition.so  
+-- looking for PCL_STEREO
+-- Found PCL_STEREO: /usr/local/pcl1.13/lib/libpcl_stereo.so  
+-- looking for PCL_OUTOFCORE
+-- Found PCL_OUTOFCORE: /usr/local/pcl1.13/lib/libpcl_outofcore.so  
+-- looking for PCL_PEOPLE
+-- Found PCL_PEOPLE: /usr/local/pcl1.13/lib/libpcl_people.so  
+-- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/libOpenNI2.so;libusb::libusb;vtkChartsCore;vtkCommonColor;vtkCommonCore;vtksys;vtkCommonDataModel;vtkCommonMath;vtkCommonMisc;vtkCommonSystem;vtkCommonTransforms;vtkCommonExecutionModel;vtkFiltersGeneral;vtkCommonComputationalGeometry;vtkFiltersCore;vtkInfovisCore;vtkFiltersExtraction;vtkFiltersStatistics;vtkImagingFourier;vtkImagingCore;vtkalglib;vtkRenderingContext2D;vtkRenderingCore;vtkFiltersGeometry;vtkFiltersSources;vtkRenderingFreeType;/usr/lib/aarch64-linux-gnu/libfreetype.so;/usr/lib/aarch64-linux-gnu/libz.so;vtkFiltersModeling;vtkImagingSources;vtkInteractionImage;vtkImagingColor;vtkInteractionStyle;vtkInteractionWidgets;vtkFiltersHybrid;vtkImagingGeneral;vtkImagingHybrid;vtkIOImage;vtkDICOMParser;vtkmetaio;/usr/lib/aarch64-linux-gnu/libjpeg.so;/usr/lib/aarch64-linux-gnu/libpng.so;/usr/lib/aarch64-linux-gnu/libtiff.so;vtkRenderingAnnotation;vtkRenderingVolume;vtkIOXML;vtkIOCore;vtkIOXMLParser;/usr/lib/aarch64-linux-gnu/libexpat.so;vtkIOGeometry;vtkIOLegacy;vtkIOPLY;vtkRenderingLOD;vtkViewsCore;vtkViewsContext2D;vtkRenderingOpenGL2;vtkRenderingContextOpenGL2;vtkGUISupportQt;FLANN::FLANN;QHULL::QHULL  
+-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found version "1.71.0") found components: thread 
+-- Installing devel-space wrapper /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/FAST-LIVO2/scripts/hikrobot_mvs_node.py to /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/fast_livo
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/build
+Scanning dependencies of target std_srvs_generate_messages_py
+[  0%] Built target std_srvs_generate_messages_py
+[  0%] Built target nav_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_msgs_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target actionlib_msgs_generate_messages_lisp
+[  0%] Built target tf2_msgs_generate_messages_cpp
+[  0%] Built target actionlib_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target visualization_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target tf2_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target nav_msgs_generate_messages_cpp
+[  0%] Built target visualization_msgs_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target nav_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Built target visualization_msgs_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target visualization_msgs_generate_messages_nodejs
+[  0%] Built target tf2_msgs_generate_messages_nodejs
+[  0%] Built target visualization_msgs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_lisp
+[  0%] Built target nav_msgs_generate_messages_lisp
+Scanning dependencies of target tf_generate_messages_cpp
+Scanning dependencies of target tf_generate_messages_lisp
+[  0%] Built target tf_generate_messages_lisp
+[  0%] Built target tf_generate_messages_cpp
+Scanning dependencies of target tf_generate_messages_nodejs
+Scanning dependencies of target actionlib_generate_messages_lisp
+[  0%] Built target actionlib_generate_messages_lisp
+[  0%] Built target tf_generate_messages_nodejs
+Scanning dependencies of target actionlib_generate_messages_eus
+Scanning dependencies of target actionlib_generate_messages_cpp
+[  0%] Built target actionlib_generate_messages_eus
+[  0%] Built target actionlib_generate_messages_cpp
+Scanning dependencies of target actionlib_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_nodejs
+[ 12%] Built target vikit_ros
+Scanning dependencies of target tf_generate_messages_eus
+[ 12%] Built target tf_generate_messages_eus
+Scanning dependencies of target tf_generate_messages_py
+[ 12%] Built target tf_generate_messages_py
+Scanning dependencies of target actionlib_generate_messages_py
+[ 12%] Built target actionlib_generate_messages_py
+Scanning dependencies of target livox_ros_driver2_generate_messages_lisp
+[ 12%] Built target livox_ros_driver2_generate_messages_lisp
+Scanning dependencies of target livox_ros_driver2_generate_messages_py
+[ 12%] Built target livox_ros_driver2_generate_messages_py
+Scanning dependencies of target livox_ros_driver2_generate_messages_cpp
+[ 12%] Built target livox_ros_driver2_generate_messages_cpp
+Scanning dependencies of target livox_ros_driver2_generate_messages_eus
+[ 12%] Built target livox_ros_driver2_generate_messages_eus
+Scanning dependencies of target topic_tools_generate_messages_py
+[ 12%] Built target topic_tools_generate_messages_py
+Scanning dependencies of target topic_tools_generate_messages_nodejs
+[ 12%] Built target topic_tools_generate_messages_nodejs
+Scanning dependencies of target topic_tools_generate_messages_lisp
+[ 12%] Built target topic_tools_generate_messages_lisp
+Scanning dependencies of target nodelet_generate_messages_lisp
+[ 12%] Built target nodelet_generate_messages_lisp
+Scanning dependencies of target nodelet_generate_messages_py
+[ 12%] Built target nodelet_generate_messages_py
+Scanning dependencies of target bond_generate_messages_lisp
+[ 12%] Built target bond_generate_messages_lisp
+Scanning dependencies of target pcl_msgs_generate_messages_lisp
+[ 12%] Built target pcl_msgs_generate_messages_lisp
+Scanning dependencies of target nodelet_generate_messages_eus
+[ 12%] Built target nodelet_generate_messages_eus
+Scanning dependencies of target topic_tools_generate_messages_eus
+[ 12%] Built target topic_tools_generate_messages_eus
+Scanning dependencies of target dynamic_reconfigure_generate_messages_cpp
+[ 12%] Built target dynamic_reconfigure_generate_messages_cpp
+Scanning dependencies of target pcl_msgs_generate_messages_nodejs
+[ 12%] Built target pcl_msgs_generate_messages_nodejs
+Scanning dependencies of target pcl_ros_gencfg
+[ 12%] Built target pcl_ros_gencfg
+Scanning dependencies of target std_srvs_generate_messages_lisp
+[ 12%] Built target std_srvs_generate_messages_lisp
+Scanning dependencies of target dynamic_reconfigure_generate_messages_lisp
+[ 12%] Built target dynamic_reconfigure_generate_messages_lisp
+Scanning dependencies of target dynamic_reconfigure_generate_messages_py
+[ 12%] Built target dynamic_reconfigure_generate_messages_py
+Scanning dependencies of target pcl_msgs_generate_messages_py
+[ 12%] Built target pcl_msgs_generate_messages_py
+Scanning dependencies of target dynamic_reconfigure_gencfg
+[ 12%] Built target dynamic_reconfigure_gencfg
+Scanning dependencies of target nodelet_generate_messages_cpp
+[ 12%] Built target nodelet_generate_messages_cpp
+Scanning dependencies of target dynamic_reconfigure_generate_messages_eus
+[ 12%] Built target dynamic_reconfigure_generate_messages_eus
+Scanning dependencies of target topic_tools_generate_messages_cpp
+[ 12%] Built target topic_tools_generate_messages_cpp
+Scanning dependencies of target pcl_msgs_generate_messages_eus
+[ 12%] Built target pcl_msgs_generate_messages_eus
+Scanning dependencies of target std_srvs_generate_messages_cpp
+[ 12%] Built target std_srvs_generate_messages_cpp
+Scanning dependencies of target bond_generate_messages_cpp
+[ 12%] Built target bond_generate_messages_cpp
+Scanning dependencies of target bond_generate_messages_eus
+[ 12%] Built target bond_generate_messages_eus
+Scanning dependencies of target nodelet_generate_messages_nodejs
+[ 12%] Built target nodelet_generate_messages_nodejs
+Scanning dependencies of target bond_generate_messages_nodejs
+[ 12%] Built target bond_generate_messages_nodejs
+Scanning dependencies of target livox_ros_driver2_generate_messages_nodejs
+[ 12%] Built target livox_ros_driver2_generate_messages_nodejs
+Scanning dependencies of target bond_generate_messages_py
+[ 12%] Built target bond_generate_messages_py
+Scanning dependencies of target dynamic_reconfigure_generate_messages_nodejs
+[ 12%] Built target dynamic_reconfigure_generate_messages_nodejs
+Scanning dependencies of target pcl_msgs_generate_messages_cpp
+[ 12%] Built target pcl_msgs_generate_messages_cpp
+Scanning dependencies of target nodelet_topic_tools_gencfg
+[ 12%] Built target nodelet_topic_tools_gencfg
+Scanning dependencies of target std_srvs_generate_messages_eus
+[ 12%] Built target std_srvs_generate_messages_eus
+Scanning dependencies of target std_srvs_generate_messages_nodejs
+[ 12%] Built target std_srvs_generate_messages_nodejs
+Scanning dependencies of target imu_proc
+[ 18%] Building CXX object FAST-LIVO2/CMakeFiles/imu_proc.dir/src/IMU_Processing.cpp.o
+Scanning dependencies of target vio
+[ 25%] Building CXX object FAST-LIVO2/CMakeFiles/vio.dir/src/vio.cpp.o
+[ 31%] Linking CXX shared library /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/libimu_proc.so
+[ 31%] Built target imu_proc
+Scanning dependencies of target lio
+[ 37%] Building CXX object FAST-LIVO2/CMakeFiles/lio.dir/src/voxel_map.cpp.o
+[ 43%] Building CXX object FAST-LIVO2/CMakeFiles/vio.dir/src/frame.cpp.o
+[ 50%] Building CXX object FAST-LIVO2/CMakeFiles/vio.dir/src/visual_point.cpp.o
+[ 56%] Linking CXX shared library /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/libvio.so
+[ 56%] Built target vio
+Scanning dependencies of target pre
+[ 62%] Building CXX object FAST-LIVO2/CMakeFiles/pre.dir/src/preprocess.cpp.o
+[ 68%] Linking CXX shared library /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/liblio.so
+[ 68%] Built target lio
+Scanning dependencies of target laser_mapping
+[ 75%] Building CXX object FAST-LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o
+[ 81%] Linking CXX shared library /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/libpre.so
+[ 81%] Built target pre
+[ 87%] Linking CXX shared library /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/liblaser_mapping.so
+[ 87%] Built target laser_mapping
+Scanning dependencies of target fastlivo_mapping
+[ 93%] Building CXX object FAST-LIVO2/CMakeFiles/fastlivo_mapping.dir/src/main.cpp.o
+make: *** [Makefile:130: all] Terminated
+make[2]: *** [FAST-LIVO2/CMakeFiles/fastlivo_mapping.dir/build.make:63: FAST-LIVO2/CMakeFiles/fastlivo_mapping.dir/src/main.cpp.o] Terminated
+make[1]: *** [CMakeFiles/Makefile2:2390: FAST-LIVO2/CMakeFiles/fastlivo_mapping.dir/all] Terminated

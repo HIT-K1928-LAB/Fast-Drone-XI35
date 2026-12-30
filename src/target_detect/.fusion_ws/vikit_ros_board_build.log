@@ -1,0 +1,45 @@
+-- Using CATKIN_DEVEL_PREFIX: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel
+-- Using CMAKE_PREFIX_PATH: /root/Fast-Drone-XI35/devel;/opt/ros/noetic
+-- This workspace overlays: /root/Fast-Drone-XI35/devel;/opt/ros/noetic
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using Debian Python package layout
+-- Using empy: /usr/lib/python3/dist-packages/em.py
+-- Using CATKIN_ENABLE_TESTING: OFF
+-- catkin 0.8.12
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 2 packages in topological order:
+-- ~~  - rtmdet_lidar_perception
+-- ~~  - vikit_ros
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'rtmdet_lidar_perception'
+-- ==> add_subdirectory(rtmdet_lidar_perception)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- external path for tensorrt not found
+-- Found CUDA: /usr/local/cuda (found suitable exact version "11.4") 
+-- Found CUDA: /usr/local/cuda (found version "11.4") 
+-- rtmdet_lidar_perception: 2 messages, 0 services
+-- Installing devel-space wrapper /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src/rtmdet_lidar_perception/scripts/rtmdet_detection_frontend.py to /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/rtmdet_lidar_perception
+-- +++ processing catkin package: 'vikit_ros'
+-- ==> add_subdirectory(vikit_ros)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Found CUDA: /usr/local/cuda (found suitable exact version "11.4") 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/build
+Scanning dependencies of target vikit_ros
+[ 50%] Building CXX object vikit_ros/CMakeFiles/vikit_ros.dir/src/output_helper.cpp.o
+[100%] Linking CXX shared library /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel/lib/libvikit_ros.so
+[100%] Built target vikit_ros
+Base path: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws
+Source space: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src
+Build space: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/build
+Devel space: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel
+Install space: /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/install
+####
+#### Running command: "cmake /root/Fast-Drone-XI35/src/target_detect/.fusion_ws/src -DOpenCV_DIR=/usr/local/opencv-4.5.4/lib/cmake/opencv4 -DCATKIN_ENABLE_TESTING=OFF -DCATKIN_DEVEL_PREFIX=/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/devel -DCMAKE_INSTALL_PREFIX=/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/install -G Unix Makefiles" in "/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/build"
+####
+####
+#### Running command: "make -j2" in "/root/Fast-Drone-XI35/src/target_detect/.fusion_ws/build/vikit_ros"
+####

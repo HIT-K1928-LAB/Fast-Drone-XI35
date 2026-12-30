@@ -1,0 +1,19 @@
+CONTAINER_LOG=/tmp/rtmdet-synthetic.yYhOrKHP
+JPEG (480, 640, 3) 6704 bgr8; jpeg compressed bgr8
+FOXGLOVE HTTP 101, advertised /rtmdet_tiny/annotated/compressed
+STATS {"engine": "/root/data/rtmdet-orin02/model/rtmdet_tiny_640_fp16.engine", "confidence": 0.41358643770217896, "window_s": 5.02333440800021, "source_stamp_ns": 1796973083536837816, "received": 150, "processed": 150, "detection_overwritten": 0, "annotated_published": 149, "preview_overwritten": 0, "detection_fps": 29.860643910369294, "annotated_fps": 29.661572950966832, "p95_ms": {"preprocess": 4.15, "inference": 18.83, "postprocess": 4.77, "detect": 27.58, "preview_work": 5.87, "preview": 33.69}}
+保存到 /root/data/rtmdet_recordings/20261211_071127_LGn7Xf/rtmdet_rgb_annotated.bag
+正在录制原始 RGB、带框 JPEG、检测统计及整机 CPU/内存。按 Ctrl+C 结束并封包。
+[0m[ INFO] [1796973088.098876852]: Subscribing to /camera/color/image_raw[0m
+[0m[ INFO] [1796973088.102818105]: Subscribing to /rtmdet_tiny/annotated/compressed[0m
+[0m[ INFO] [1796973088.106490541]: Subscribing to /rtmdet_tiny/stats[0m
+[0m[ INFO] [1796973088.110912552]: Recording to '/root/data/rtmdet_recordings/20261211_071127_LGn7Xf/rtmdet_rgb_annotated.bag'.[0m
+^CCPU 整机占用平均 11.50%，峰值 24.16%
+内存平均 3989.77 MiB，峰值 3997.04 MiB / 15503.21 MiB
+资源采样：/root/data/rtmdet_recordings/20261211_071127_LGn7Xf/resource_usage.csv
+资源汇总：/root/data/rtmdet_recordings/20261211_071127_LGn7Xf/resource_summary.json
+录包已封包：/root/data/rtmdet_recordings/20261211_071127_LGn7Xf/rtmdet_rgb_annotated.bag
+Recording span: 5.78 s
+/camera/color/image_raw: 174
+/rtmdet_tiny/annotated/compressed: 174
+/rtmdet_tiny/stats: 3

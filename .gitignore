@@ -39,3 +39,9 @@ libcustom_layernorm.so
 
 # Local isolated feature worktrees.
 .worktrees/
+
+# Orin local Python artifacts and large wheels
+venv/
+.venv/
+*.whl
+src/target_detect/target_detect/rtmdet-gpu.*/
