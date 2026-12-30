@@ -1,0 +1,19 @@
+# Approximate ground-test values. The production template stays unverified.
+# Camera optical frame to the MID-360 IMU/body used by FAST-LIVO2.
+external_projection_calibrated: true
+use_camera_rotation_matrix: true
+use_vins_extrinsic: false
+frame_id: camera_init
+global_frame_id: camera_init
+camera_r00: -0.001750
+camera_r01: 0.359606
+camera_r02: 0.933103
+camera_r10: -0.999988
+camera_r11: -0.004927
+camera_r12: 0.000023
+camera_r20: 0.004606
+camera_r21: -0.933091
+camera_r22: 0.359610
+camera_tx: 0.070244
+camera_ty: 0.009740
+camera_tz: -0.066097

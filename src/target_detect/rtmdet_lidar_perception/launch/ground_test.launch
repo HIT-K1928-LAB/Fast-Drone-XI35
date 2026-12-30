@@ -1,0 +1,23 @@
+<launch>
+  <include file="$(find hikrobot_camera)/launch/hikrobot_camera_indoor.launch"/>
+  <include file="$(find livox_ros_driver2)/launch_ROS1/msg_MID360s.launch">
+    <arg name="lidar_bag" value="false"/>
+    <arg name="imu_bag" value="false"/>
+  </include>
+  <include file="$(find fast_livo)/launch/mapping_mid360_hikrobot_rk3588.launch"/>
+  <!-- Use a LiDAR/IMU-only pose; the RGB detector uses a separate stream. -->
+  <param name="/common/img_en" value="0" type="int"/>
+
+  <node pkg="rtmdet_lidar_perception" type="publish_ground_camera_info.py"
+        name="rtmdet_ground_camera_info" output="screen">
+    <rosparam file="$(find rtmdet_lidar_perception)/config/ground_test_intrinsics.yaml"/>
+  </node>
+
+  <include file="$(find rtmdet_lidar_perception)/launch/perception.launch">
+    <!-- Enable fusion only after calibration to the MID-360 IMU frame. -->
+    <arg name="calibration_ready" value="true"/>
+    <arg name="calibration_file" value="$(find rtmdet_lidar_perception)/config/ground_test_projection.yaml"/>
+    <arg name="camera_info_topic" value="/rtmdet_ground/camera_info"/>
+    <arg name="odom_topic" value="/aft_mapped_to_init"/>
+  </include>
+</launch>

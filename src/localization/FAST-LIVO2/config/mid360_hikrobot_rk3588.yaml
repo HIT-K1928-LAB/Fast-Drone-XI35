@@ -1,5 +1,5 @@
 common:
-  img_topic: "/hikrobot_camera/image_raw"
+  img_topic: "/hikrobot_camera/rgb"
   lid_topic: "/livox/lidar"
   imu_topic: "/livox/imu"
   img_en: true
@@ -21,13 +21,9 @@ extrin_calib:
   extrinsic_R: [1, 0, 0,
                 0, 1, 0,
                 0, 0, 1]
-  # FAST-Calib three-scene result, 2026-08-09.
-  # T_cam_lidar: p_camera = Rcl * p_lidar + Pcl.
-  # Joint control-point RMSE: 0.133 m; maximum residual: 0.200 m.
-  Rcl: [-0.001750, -0.999988,  0.004606,
-         0.359606, -0.004927, -0.933091,
-         0.933103,  0.000023,  0.359610]
-  Pcl: [0.010167, -0.086887, -0.041776]
+  # T_cam_lidar = hik8 T_cam_imu @ refined T_imu_lidar
+  Rcl: [-0.0042522111667789, -0.9998820194173228, 0.01473243021655868, 0.33238552012507033, -0.015308316617055978, -0.943019673959974, 0.9431337618919059, 0.0008872954901889155, 0.33241187972504443]
+  Pcl: [-0.01312274423293849, -0.13792776491330516, -0.10842138341175639]
 
 time_offset:
   imu_time_offset: 0.0
@@ -109,3 +105,20 @@ pcd_save:
 image_save:
   img_save_en: false
   interval: 1
+
+# PX4 external odometry. The calibration is treated as LiDAR to flight-controller IMU.
+px4_external_odometry:
+  enabled: true
+  topic: "/mavros/odometry/out"
+  frame_id: "odom"
+  child_frame_id: "base_link"
+  rate_hz: 0.0
+  position_stddev: 0.05
+  orientation_stddev: 0.05
+  linear_velocity_stddev: 0.10
+  angular_velocity_stddev: 0.05
+
+R_fcu_livox: [0.937752, 0.005222, 0.347266,
+              0.005522, 0.999536, -0.029941,
+             -0.347261, 0.029995, 0.937289]
+t_fcu_livox: [0.041278, 0.024997, 0.064439]

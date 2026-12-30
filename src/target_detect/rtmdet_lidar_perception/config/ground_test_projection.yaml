@@ -1,0 +1,18 @@
+# Camera optical to MID360 aligned body
+camera_r00: -0.004251930260218651
+camera_r01: 0.33238581661483885
+camera_r02: 0.9431341802170528
+camera_r10: -0.9998828379133025
+camera_r11: -0.015308141662319436
+camera_r12: 0.000886927913655427
+camera_r20: 0.014732718091996763
+camera_r21: -0.943018952985959
+camera_r22: 0.332411482307169
+camera_tx: 0.14804534834331293
+camera_ty: -0.015136462557915906
+camera_tz: -0.0938346499911654
+external_projection_calibrated: true
+frame_id: camera_init
+global_frame_id: camera_init
+use_camera_rotation_matrix: true
+use_vins_extrinsic: false

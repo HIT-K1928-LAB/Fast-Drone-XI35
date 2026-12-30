@@ -1,0 +1,17 @@
+# Placeholder: supply the upright Hikrobot optical-to-body transform before enabling fusion.
+# Intrinsics come from camera_info_topic and must match the actual RGB pixel grid.
+external_projection_calibrated: false
+use_camera_rotation_matrix: true
+use_vins_extrinsic: false
+camera_r00: 1.0
+camera_r01: 0.0
+camera_r02: 0.0
+camera_r10: 0.0
+camera_r11: 1.0
+camera_r12: 0.0
+camera_r20: 0.0
+camera_r21: 0.0
+camera_r22: 1.0
+camera_tx: 0.0
+camera_ty: 0.0
+camera_tz: 0.0

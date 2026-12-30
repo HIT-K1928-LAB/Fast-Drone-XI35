@@ -1,0 +1,29 @@
+<launch>
+  <arg name="rtmdet_root" default="/root/Fast-Drone-XI35/src/target_detect"/>
+  <arg name="image_topic" default="/hikrobot_camera/rgb"/>
+  <arg name="camera_info_topic" default="/hikrobot_camera/camera_info"/>
+  <arg name="detections_topic" default="/rtmdet_tiny/detections"/>
+  <arg name="lidar_cloud_topic" default="/cloud_registered"/>
+  <arg name="odom_topic" default="/mavros/local_position/odom"/>
+  <arg name="calibration_ready" default="false"/>
+  <arg name="calibration_file" default="$(find rtmdet_lidar_perception)/config/hik_lidar_projection.yaml"/>
+
+  <node pkg="rtmdet_lidar_perception" type="rtmdet_detection_frontend.py"
+        name="rtmdet_detection_frontend" output="screen"
+        launch-prefix="$(arg rtmdet_root)/venv/bin/python">
+    <env name="LD_LIBRARY_PATH" value="$(arg rtmdet_root)/dependencies/openblas/usr/lib/aarch64-linux-gnu/openblas-pthread:$(optenv LD_LIBRARY_PATH)"/>
+    <param name="runtime_dir" value="$(arg rtmdet_root)/rtmdet-orin02"/>
+    <param name="image_topic" value="$(arg image_topic)"/>
+    <param name="detections_topic" value="$(arg detections_topic)"/>
+    <param name="confidence" value="0.60"/>
+    <param name="detect_hz" value="10.0"/>
+  </node>
+
+  <include if="$(arg calibration_ready)" file="$(find rtmdet_lidar_perception)/launch/lidar_fusion.launch">
+    <arg name="camera_info_topic" value="$(arg camera_info_topic)"/>
+    <arg name="detections_topic" value="$(arg detections_topic)"/>
+    <arg name="cloud_topic" value="$(arg lidar_cloud_topic)"/>
+    <arg name="odom_topic" value="$(arg odom_topic)"/>
+    <arg name="calibration_file" value="$(arg calibration_file)"/>
+  </include>
+</launch>

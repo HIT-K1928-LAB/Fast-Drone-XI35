@@ -1,0 +1,7 @@
+# Estimated parameters for the live 4096 x 2460 RGB stream.
+width: 4096
+height: 2460
+fx: 3490.0
+fy: 3490.0
+cx: 2047.5
+cy: 1229.5

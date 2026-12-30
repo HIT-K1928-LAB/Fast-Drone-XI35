@@ -125,6 +125,7 @@ class YoloTrtNode {
         pnh_.param<double>("camera_pitch", camera_pitch_, 0.0);
         pnh_.param<double>("camera_yaw", camera_yaw_, 0.0);
         pnh_.param<int>("detect_hz", detect_hz_, 30);
+        pnh_.param<int>("annotated_image_width", annotated_image_width_, 640);
 
         loadEngine();
 
@@ -227,7 +228,8 @@ class YoloTrtNode {
         }
         last_infer_time_ = now;
 
-        cv::Mat image           = cv_ptr->image.clone();
+        const cv::Mat& image    = cv_ptr->image;
+        if (image.empty()) return;
         LetterboxInfo letterbox = preprocess(image);
         if (!infer()) {
             ROS_WARN_STREAM_THROTTLE(1.0, "TensorRT inference failed");
@@ -235,8 +237,7 @@ class YoloTrtNode {
         }
 
         std::vector<Detection> detections = postprocess(image.size(), letterbox);
-        drawDetections(image, detections);
-        publishAnnotatedImage(msg->header, image);
+        publishAnnotatedImage(msg->header, image, detections);
         publishMarkers(msg->header, image.size(), detections);
         publishTargetPoint(msg->header, detections);
     }
@@ -363,23 +364,40 @@ class YoloTrtNode {
         return nms(std::move(detections), nms_threshold_);
     }
 
-    void drawDetections(cv::Mat& image, const std::vector<Detection>& detections) {
+    void publishAnnotatedImage(
+        const std_msgs::Header& header, const cv::Mat& image,
+        const std::vector<Detection>& detections) {
+        cv::Mat preview;
+        if (annotated_image_width_ > 0 && image.cols > annotated_image_width_) {
+            const int height = std::max(
+                1, cvRound(image.rows * (static_cast<double>(annotated_image_width_) / image.cols)));
+            cv::resize(image, preview, cv::Size(annotated_image_width_, height), 0, 0, cv::INTER_AREA);
+        } else {
+            preview = image.clone();
+        }
+
+        // Draw after downsampling so the labels stay legible in the preview.
+        const double scale_x = static_cast<double>(preview.cols) / image.cols;
+        const double scale_y = static_cast<double>(preview.rows) / image.rows;
         for (const Detection& det : detections) {
-            cv::rectangle(image, det.box, cv::Scalar(0, 255, 0), 2);
+            const cv::Point top_left(
+                cvFloor(det.box.x * scale_x), cvFloor(det.box.y * scale_y));
+            const cv::Point bottom_right(
+                cvCeil((det.box.x + det.box.width) * scale_x),
+                cvCeil((det.box.y + det.box.height) * scale_y));
+            cv::rectangle(preview, cv::Rect(top_left, bottom_right), cv::Scalar(0, 255, 0), 2);
+
             char label[64];
             std::snprintf(label, sizeof(label), "target %.2f", det.score);
-            const int base_line = 0;
             cv::putText(
-                image, label, cv::Point(det.box.x, std::max(20, det.box.y - base_line - 4)),
+                preview, label, cv::Point(top_left.x, std::max(20, top_left.y - 4)),
                 cv::FONT_HERSHEY_SIMPLEX, 0.6, cv::Scalar(0, 255, 0), 2);
         }
-    }
 
-    void publishAnnotatedImage(const std_msgs::Header& header, const cv::Mat& image) {
         cv_bridge::CvImage out;
         out.header   = header;
         out.encoding = sensor_msgs::image_encodings::BGR8;
-        out.image    = image;
+        out.image    = preview;
         annotated_pub_.publish(out.toImageMsg());
     }
 
@@ -610,6 +628,7 @@ class YoloTrtNode {
     double camera_pitch_     = 0.0;
     double camera_yaw_       = 0.0;
     int detect_hz_           = 30;
+    int annotated_image_width_ = 640;
     ros::Time last_infer_time_;
     std::mutex depth_mutex_;
     std::mutex odom_mutex_;

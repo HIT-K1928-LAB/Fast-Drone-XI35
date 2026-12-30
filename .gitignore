@@ -34,3 +34,23 @@ libcustom_layernorm.so
 
 # Claude Code local settings.
 .claude/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# 离线 Python wheel 包不提交到普通 Git
+*.whl
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 运行日志
+*.log
+
+# rtmdet 带随机后缀的临时输出目录
+src/target_detect/rtmdet-*.[A-Za-z0-9]*/

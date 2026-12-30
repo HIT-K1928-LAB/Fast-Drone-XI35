@@ -1,10 +1,12 @@
 <launch>
   <arg name="rviz" default="false"/>
+  <arg name="img_en" default="true"/>
 
   <rosparam command="load" file="$(find fast_livo)/config/mid360_hikrobot_rk3588.yaml"/>
+  <param name="common/img_en" value="$(arg img_en)" type="bool"/>
 
   <node pkg="fast_livo" type="fastlivo_mapping" name="laserMapping" output="screen">
-    <rosparam file="$(find fast_livo)/config/camera_hikrobot_cs020.yaml"/>
+    <rosparam file="$(find fast_livo)/config/camera_hik_orin06.yaml"/>
   </node>
 
   <group if="$(arg rviz)">

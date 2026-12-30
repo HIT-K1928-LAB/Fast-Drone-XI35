@@ -1,0 +1,18 @@
+cam0:
+  cam_overlaps: []
+  camera_model: pinhole
+  distortion_coeffs:
+  - -0.08815999113625009
+  - 0.10739198962066425
+  - 9.008383495233638e-05
+  - 0.001209030136608875
+  distortion_model: radtan
+  intrinsics:
+  - 3489.1955692963647
+  - 3491.6172238477257
+  - 2058.9557786187265
+  - 1222.748505072442
+  resolution:
+  - 4096
+  - 2460
+  rostopic: /hikrobot_camera/rgb/compressed

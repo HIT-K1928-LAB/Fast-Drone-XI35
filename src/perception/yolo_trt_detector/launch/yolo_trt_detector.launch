@@ -1,6 +1,6 @@
 <launch>
   <arg name="engine_file" default="$(find yolo_trt_detector)/models/best_yolo11s_v2_good.engine" />
-  <arg name="image_topic" default="/camera/infra1/image_rect_raw" />
+  <arg name="image_topic" default="/hikrobot_camera/rgb" />
   <arg name="depth_topic" default="/camera/depth/image_rect_raw" />
   <arg name="camera_info_topic" default="/camera/infra1/camera_info" />
   <arg name="odom_topic" default="/kf_fusion/kf_imu_odom" />
@@ -20,6 +20,7 @@
   <arg name="camera_pitch" default="0.0" />
   <arg name="camera_yaw" default="0.0" />
   <arg name="detect_hz" default="30" />
+  <arg name="annotated_image_width" default="640" />
   <arg name="rviz" default="false" />
 
   <node pkg="yolo_trt_detector" type="yolo_trt_node" name="yolo_trt_node" output="screen">
@@ -44,6 +45,7 @@
     <param name="camera_pitch" value="$(arg camera_pitch)" />
     <param name="camera_yaw" value="$(arg camera_yaw)" />
     <param name="detect_hz" value="$(arg detect_hz)" />
+    <param name="annotated_image_width" type="int" value="$(arg annotated_image_width)" />
   </node>
 
   <node if="$(arg rviz)" pkg="rviz" type="rviz" name="yolo_trt_rviz"
